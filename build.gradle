@@ -9,7 +9,7 @@ repositories {
 
 dependencies {
   implementation 'org.codehaus.groovy:groovy-all:2.4.21'
-  implementation 'org.jenkins-ci.main:jenkins-core:2.595'
+  implementation 'org.jenkins-ci.main:jenkins-core:2.596'
   implementation 'org.jenkins-ci.plugins.workflow:workflow-cps:4407.v05c0cb_8fb_827'
   implementation(
     'org.jenkins-ci.plugins.workflow:workflow-step-api:741.v5263d8b_93a_2b_@jar'
